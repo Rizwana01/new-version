@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F7F7F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Subject Input -->
+        <EditText
+            android:id="@+id/editSubject"
+            android:hint="Enter Subject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp"
+            android:inputType="textPersonName"/>
+
+        <!-- Topic Input -->
+        <EditText
+            android:id="@+id/editTopic"
+            android:hint="Enter Topic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp"
+            android:inputType="textPersonName"/>
+
+        <!-- Chronometer -->
+        <Chronometer
+            android:id="@+id/chronometer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:padding="12dp"
+            android:background="#E0E0E0"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Start Button -->
+        <Button
+            android:id="@+id/btnStart"
+            android:text="Start"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Stop Button -->
+        <Button
+            android:id="@+id/btnStop"
+            android:text="Stop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Log TextView -->
+        <TextView
+            android:id="@+id/textLog"
+            android:text="No logs yet."
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="#EFEFEF"
+            android:textSize="16sp"
+            android:scrollbars="vertical"/>
+
+    </LinearLayout>
+</ScrollView>
